@@ -1,1 +1,12 @@
-Hello Git!
+CI/CD (Continuous Integration & Continuous Deployment) is a DevOps practice for automating software delivery.
+CI ensures that developers merge code frequently into a shared repository where automated builds and tests run.
+CD automatically deploys code changes to production after successful CI, ensuring faster and reliable delivery.
+Benefits of CI/CD:
+1. Faster feedback and early bug detection.
+2. Reduced integration problems and conflicts.
+3. Automated testing and deployment.
+4. Supports agile development and DevOps culture.
+5. Ensures consistent and high-quality software delivery.
+Real-world CI/CD tools: Jenkins, GitHub Actions, GitLab CI, CircleCI, Travis CI.
+CI/CD pipeline stages include: Code → Build → Test → Deploy → Monitor → Feedback.
+CI/CD allows teams to deliver software faster, maintain high quality, and respond to customer needs quickly.
